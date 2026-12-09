@@ -33,6 +33,14 @@ local laptopMonitor = {
 
 hl.monitor(laptopMonitor)
 
+hl.bind("switch:on:Lid Switch", function()
+    hl.monitor({ output = "eDP-1", disabled = true })
+end, { locked = true })
+
+hl.bind("switch:off:Lid Switch", function()
+    hl.monitor({ output = "eDP-1", disabled = false })
+end, { locked = true })
+
 ---------------------
 ---- MY PROGRAMS ----
 ---------------------
@@ -396,3 +404,12 @@ hl.window_rule({
     },
     no_blur = true,
 })
+
+
+
+-- Added by hyprmoncfg: its generated monitor rules load last, so nothing before this can override the applied layout.
+do
+    local path = os.getenv("HOME") .. "/.config/hypr/hyprmoncfg-monitors.lua"; local file = io.open(path, "r"); if file then
+        file:close(); dofile(path)
+    end
+end
