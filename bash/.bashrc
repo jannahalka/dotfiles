@@ -5,7 +5,7 @@ case $- in
 esac
 
 # Path to your oh-my-bash installation.
-export OSH='/home/batman/.oh-my-bash'
+export OSH="$HOME/.oh-my-bash"
 export ZEPHYR_BASE="$HOME/ncs/v3.0.0/zephyr"
 export DOTNET_SYSTEM_GLOBALIZATION_INVARIANT="1"
 export CONAN_LOGIN_USERNAME_ARTIFACTORY=tm_embedded
@@ -164,4 +164,4 @@ export PYENV_ROOT="$HOME/.pyenv"
 eval "$(pyenv init - bash)"
 
 # uv
-export PATH="/home/batman/.local/bin:$PATH"
+export PATH="$HOME/.local/bin:$PATH"
