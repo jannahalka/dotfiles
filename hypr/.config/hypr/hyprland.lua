@@ -48,7 +48,7 @@ end, { locked = true })
 -- Set programs that you use
 local terminal    = "kitty"
 local fileManager = "kitty -e yazi"
-local menu        = "rofi -show drun"
+local menu        = "~/.config/rofi/launchers/type-4/launcher.sh"
 
 
 -------------------
