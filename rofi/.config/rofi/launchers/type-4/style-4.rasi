@@ -47,6 +47,7 @@ configuration {
     alternate-urgent-foreground: var(background);
     alternate-active-background: var(active);
     alternate-active-foreground: var(background);
+    font: "JetBrainsMono Nerd Font Propo 12";
 }
 
 /*****----- Main Window -----*****/
